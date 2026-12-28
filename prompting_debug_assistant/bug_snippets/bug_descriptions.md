@@ -1,11 +1,11 @@
-Bug Snippets – Intended Behavior
+Bug Descriptions
 Bug 1 – bug1.py
 
 Intended Behavior: Check a target number and print the corresponding message.
 
 Issue Type: Syntax Error.
 
-Notes: The final if statement is missing a colon, causing a syntax error.
+Notes: The final if statement is missing a colon (:), causing a syntax error.
 
 Bug 2 – bug2.js
 
@@ -17,7 +17,7 @@ Notes: The program adds the withdrawal amount instead of subtracting it from the
 
 Bug 3 – bug3.py
 
-Intended Behavior: Search for a user and display their name and age.
+Intended Behavior: Search for a user by username and display their name and age.
 
 Issue Type: Runtime Exception.
 
@@ -37,5 +37,4 @@ Intended Behavior: Calculate the total product price and apply a discount.
 
 Issue Type: Data Type Misuse.
 
-Notes: Integer variables are used for monetary values, causing decimal values to be truncated.[files_exist] All files exist: bug_descriptions.md
-[files_empty] All files are empty: bug_descriptions.md
+Notes: Integer variables are used for monetary values, causing decimal values to be truncated.
